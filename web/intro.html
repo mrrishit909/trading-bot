@@ -420,14 +420,17 @@
     .srow { grid-template-columns:1fr 1fr; }
     .srow .nm, .srow .divc { grid-column:1 / -1; }
     .log-grid { grid-template-columns:1fr; }
-    .h-state { top:66px; left:var(--gut); right:auto; }
+    /* The run line, balance and field switch stack in normal flow here, so a taller balance block cannot run under the switch. */
+    .hero-in { padding:22px var(--gut) 0; }
+    .h-kick, .h-state { position:static; }
+    .h-state { margin-top:16px; flex-wrap:wrap; }
   }
   @media (max-width: 640px) {
     .brand { font-size:13px; letter-spacing:.18em; } .brand .acct { display:none; }
     .btn .t { display:none; } .btn kbd { display:none; } .btn { padding:0 10px; }
     .h-kick .micro { display:none; }
     .coords { display:none; }
-    .mkt { top:108px; bottom:auto; }
+    .mkt { position:static; margin-top:14px; }
     .wordmark { font-size:15.5vw; white-space:normal; line-height:1.1; }
     .kpis { gap:8px; } .kpi { min-height:92px; padding:12px; }
     .farrow { display:none; }

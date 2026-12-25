@@ -46,6 +46,8 @@ def rewrite(text):
     text = _LINK_RE.sub(_rewrite_link, text)
     text = text.replace('href="/"', f'href="{BASE}/"')
     text = text.replace("auto-refreshes every 60s", "snapshot, republished every ~30 min")
+    text = text.replace("live data, refreshes every minute", "snapshot, republished every ~30 min")
+    text = text.replace("LIVE FROM ALPACA", "SNAPSHOT FROM ALPACA (PAPER)")
     return text
 
 
