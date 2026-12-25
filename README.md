@@ -3,7 +3,7 @@
 We're building a robot that trades stocks with **pretend money** first.
 Small steps. One at a time. Nothing scary.
 
-Dashboard snapshot (pretend-money account, last published  by `publish_dashboard.py`): https://mrrishit909.github.io/trading-bot-live/
+Dashboard snapshot (pretend-money account, last published 2026-12-25 by `publish_dashboard.py`): https://mrrishit909.github.io/trading-bot-live/
 
 ## The steps
 
